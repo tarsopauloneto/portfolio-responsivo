@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio de Paulo</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">PORTFÓLIO</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">Sobre mim</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>
+          Olá, me chamo <span>Paulo de Tarso</span><br />
+          <h2>Estudante de Ciência da Computação</h2>
+        </h1>
+        <p>
+          Tenho interesse em desenvolvimento web e criei este portfólio para
+          apresentar meus projetos acadêmicos e pessoais.
+        </p>
+        <a href="#contact" class="cta-button">Entre em Contato</a>
+      </div>
+
+      <div class="profile-container">
+        <div class="profile-border"></div>
+        <img
+          src="imgs/profile.jpg"
+          alt="Perfil"
+          width="300px"
+          class="profile-pic"
+        />
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">Sobre mim</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Sou estudante de Ciência da Computação na Unifor e estou no 4º
+            semestre.
+          </p>
+          <p>
+            Apaixonado por tecnologia e gosto de aprender coisas novas, sempre
+            buscando formas de colocar em prática o que estudo.
+          </p>
+          <p>
+            Quero participar de projetos reais que me ajudem a desenvolver
+            minhas habilidades e crescer na área de desenvolvimento.
+          </p>
+          <p>
+            Destaco-me pela curiosidade, dedicação e vontade de evoluir a cada
+            experiência.
+          </p>
+        </div>
+
+        <div class="skills">
+          <div class="skill-item">
+            <div class="skill-name">
+              <span>HTML e CSS</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 75%"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-name">
+              <span>Java</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-name">
+              <span>JavaScript</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 85%"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-name">
+              <span>Python</span>
+              <span>70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 70%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2 class="section-title">Projetos</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img
+            src="imgs/1.png"
+            alt="Projeto 1"
+            height="200px"
+            class="project-img"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Corte de Chapa Bidimensional</h3>
+            <p class="project-description">
+              Algoritmo capaz de realizar cortes em uma chapa bidimensional,
+              aplicando uma lógica de alocação de peças, onde cada peça
+              representa um corte na chapa.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Java</span>
+            </div>
+            <div>
+              <a
+                href="https://github.com/tarsopauloneto/corte-chapa-2d"
+                target="_blank"
+                class="project-link"
+                ><i class="fa-brands fa-github"></i> Código</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="imgs/2.png"
+            alt="Projeto 2"
+            height="200px"
+            class="project-img"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Math Quiz</h3>
+            <p class="project-description">
+              Jogo da forca simples desenvolvido em equipe como projeto de uma
+              disciplina acadêmica. O jogo aborda questões de matemática focadas
+              em conjuntos e funções.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div>
+              <a
+                href="https://github.com/tarsopauloneto/math-quiz"
+                target="_blank"
+                class="project-link"
+                ><i class="fa-brands fa-github"></i> Código</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="imgs/3.png"
+            alt="Projeto 3"
+            height="200px"
+            class="project-img"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Controle de Estacionamento</h3>
+            <p class="project-description">
+              Sistema que simula a operação de um estacionamento no terminal.
+              Permite alocar e remover veículos, como também identificar o
+              estado da placa.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Node.js</span>
+            </div>
+            <div>
+              <a
+                href="https://github.com/tarsopauloneto/parking-control"
+                target="_blank"
+                class="project-link"
+                ><i class="fa-brands fa-github"></i> Código</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Entre em Contato</h2>
+
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name" class="form-label">Nome</label>
+          <input type="text" id="name" class="form-input" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" id="email" class="form-input" required />
+        </div>
+
+        <div class="form-group">
+          <label for="subject" class="form-label">Assunto</label>
+          <input type="text" id="subject" class="form-input" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message" class="form-label">Mensagem</label>
+          <textarea id="message" class="form-textarea" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <div class="social-links">
+        <a
+          href="https://github.com/tarsopauloneto"
+          target="_blank"
+          title="GitHub"
+          class="social-link"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a
+          href="#"
+          id="copy-email"
+          title="Clique para copiar o e-mail"
+          class="social-link"
+          ><i class="fa-solid fa-envelope"></i
+        ></a>
+      </div>
+      <p class="copyright">
+        © 2025 Paulo de Tarso. Todos os direitos reservados.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
